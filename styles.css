@@ -204,3 +204,10 @@ footer a { color:var(--muted) } footer a:hover { color:var(--ink) }
   .index::before { width:100%; margin:0 }
   .index a:nth-child(n) { padding:0; border-left:0 }
 }
+
+/* Security notice (shown only while a security release is pending or just out) */
+.notice { font:15px/1.5 var(--sans) }
+.notice .wrap { padding-top:12px; padding-bottom:4px }
+.notice p { margin:0; color:var(--ink); background:var(--ochre); border:1px solid var(--ink); border-left:4px solid var(--carmine); border-radius:2px; padding:10px 16px }
+.notice b { font-weight:700 }
+.notice a { color:var(--carmine); font-weight:600; white-space:nowrap }
